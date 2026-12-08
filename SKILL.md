@@ -5,7 +5,7 @@ description: 通过本机 Accio Desktop 本地代理与 accio-mcp-cli 调用 168
 
 # accio1688 — 1688 商家数据本地调用技能
 
-本技能通过调用本机 **Accio Desktop** 维护的本地网关（`localhost:4097`）与官方 `accio-mcp-cli`，帮助 AI 编程助手或本地自动化脚本免手填 Cookie/AK 拉取 1688 商家后台第一方数据。
+本技能支持在 **Codex、Antigravity、Claude Code、Cursor** 等桌面端智能体中直接调用 **Accio 的 1688 第一方数据接口**，通过本机 **Accio Desktop** 本地网关（`localhost:4097`）与官方 `accio-mcp-cli` 批量取数，**无需手填 Cookie/AK，且命令行取数过程不消耗 Accio 积分**。
 
 ## 前置条件
 
