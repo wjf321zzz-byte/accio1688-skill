@@ -24,14 +24,21 @@
 
 ---
 
-## 安装为 Agent Skill
+## 下载与安装
 
-将本仓库克隆或复制到对应桌面端智能体的 Skill 目录即可自动识别生效：
+### 方式一：直接下载压缩包（无需 Git）
+
+- **一键下载最新源码包（ZIP）**：[点击下载 accio1688-skill-main.zip](https://github.com/wjf321zzz-byte/accio1688-skill/archive/refs/heads/main.zip)
+- **稳定版本发布页（Releases）**：[前往 Releases 下载 `v1.0.0`](https://github.com/wjf321zzz-byte/accio1688-skill/releases/latest)
+
+下载解压后，将文件夹重命名为 `accio1688` 并放到对应桌面端智能体的 Skill 目录即可：
 
 | 智能体 / 工具 | 推荐安装路径 |
 |---|---|
 | **Antigravity** | `~/.gemini/config/skills/accio1688/` |
 | **Codex / 通用 `.agents` 规范** | `~/.agents/skills/accio1688/` 或项目根目录 `.agents/skills/accio1688/` |
+
+### 方式二：Git 克隆安装
 
 ```bash
 git clone https://github.com/wjf321zzz-byte/accio1688-skill.git ~/.gemini/config/skills/accio1688
